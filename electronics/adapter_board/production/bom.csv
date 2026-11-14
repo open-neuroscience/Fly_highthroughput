@@ -1,0 +1,4 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"H1, H2, H3, H4",MountingHole_3.2mm_M3,4,MountingHole,
+"J1, J2, J3, J4, J5, J6, J7, J8",JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,8,Conn_01x03_Socket,
+J10,IDC-Header_2x06_P2.54mm_Horizontal,1,Conn_02x06_Odd_Even,C9141
